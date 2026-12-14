@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Cible e-sport" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="180" cy="320" r="126" stroke-width="2" stroke-dasharray="5 10"/>
+<circle cx="180" cy="320" r="82" stroke-width="2"/><circle cx="180" cy="320" r="30" stroke-width="3"/>
+<path stroke-width="3" d="M180 150v-34M180 524v-34M10 320h34M316 320h34"/>
+<path stroke-width="2" d="m180 280 18 40-18 40-18-40z"/>
+  </g>
+</svg>

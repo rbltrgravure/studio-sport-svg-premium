@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Rayonnement radial" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="180" cy="320" r="65" stroke-width="2"/>
+<circle cx="180" cy="320" r="112" stroke-width="1.5" stroke-dasharray="4 10"/>
+<path stroke-width="2" d="M180 145v-40M180 535v-40M5 320h40M315 320h40M56 196l28 28M276 416l28 28M304 196l-28 28M84 416l-28 28"/>
+  </g>
+</svg>

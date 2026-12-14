@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Balayage diagonal" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="2" d="M-20 520 340 160M20 580 380 220M-20 440 260 160" opacity=".8"/>
+<path stroke-width="1.5" opacity=".3" d="M0 600 360 240"/>
+  </g>
+</svg>

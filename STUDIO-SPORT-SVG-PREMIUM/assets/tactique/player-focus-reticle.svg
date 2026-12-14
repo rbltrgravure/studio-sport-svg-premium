@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Focus joueur" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3" d="M105 185h-42v42 M255 185h42v42 M105 455h-42v-42 M255 455h42v-42"/>
+<circle cx="180" cy="320" r="72" stroke-width="2" stroke-dasharray="5 9"/>
+<circle cx="180" cy="320" r="7" fill="#C6FF00" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Zone d'essai rugby" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="2" d="M35 170h290v300H35z M35 230h290 M35 410h290 M180 170v300"/>
+<path stroke-width="3" d="M145 145v-48h70v48 M180 97v-32 M155 65h50"/>
+<path stroke-width="2" opacity=".45" d="M55 320h250"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Arc de tir basket" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3" d="M40 470 Q170 65 310 250" stroke-dasharray="8 10"/>
+<path stroke-width="2" d="M274 235h58v8h-58z M282 243l-8 38m50-38 8 38 M270 281h68"/>
+<circle cx="40" cy="470" r="9" fill="#C6FF00" stroke="none"/><path stroke-width="2" d="m296 226 16 24 16-24"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Trajectoire service tennis" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3" d="M42 500 Q100 430 130 300 T290 130" stroke-dasharray="6 10"/>
+<circle cx="42" cy="500" r="8" fill="#C6FF00" stroke="none"/><circle cx="290" cy="130" r="12" stroke-width="2"/>
+<path stroke-width="1.5" opacity=".35" d="M30 170h300M30 470h300M180 110v420"/>
+  </g>
+</svg>

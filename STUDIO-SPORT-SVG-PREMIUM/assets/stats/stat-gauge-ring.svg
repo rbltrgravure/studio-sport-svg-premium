@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Jauge de performance" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="180" cy="320" r="112" stroke-width="12" opacity=".16"/>
+<circle cx="180" cy="320" r="112" stroke-width="12" stroke-dasharray="430 704" transform="rotate(-90 180 320)"/>
+<path stroke-width="3" d="M180 208v-24 M292 320h24 M180 432v24 M68 320H44"/>
+<circle cx="180" cy="320" r="7" fill="#C6FF00" stroke="none"/>
+  </g>
+</svg>

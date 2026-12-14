@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Croix de cadrage" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="2" d="M180 110v72m0 276v72M30 320h72m156 0h72"/>
+<circle cx="180" cy="320" r="58" stroke-width="1.5" stroke-dasharray="4 8"/>
+<circle cx="180" cy="320" r="4" fill="#C6FF00" stroke="none"/>
+  </g>
+</svg>

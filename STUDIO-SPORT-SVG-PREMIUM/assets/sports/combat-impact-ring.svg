@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Impact combat" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3" d="M180 190l14 74 52-55-27 70 78-3-69 36 62 47-76-18 7 78-41-66-42 66 8-78-76 18 62-47-69-36 78 3-27-70 52 55z" opacity=".85"/>
+<circle cx="180" cy="320" r="104" stroke-width="2" stroke-dasharray="4 12" opacity=".5"/>
+<circle cx="180" cy="320" r="72" stroke-width="1" opacity=".35"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Cadre scoreboard" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3" d="M34 185h292v270H34z M34 250h292 M180 185v270"/>
+<path stroke-width="2" d="M54 205h72M234 205h72M54 430h72M234 430h72"/>
+<circle cx="180" cy="320" r="22" stroke-width="2"/>
+  </g>
+</svg>

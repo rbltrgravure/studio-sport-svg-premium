@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Repère breaking" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="4" d="M40 190h80 M40 190v80 M320 450h-80 M320 450v-80"/>
+<path stroke-width="2" d="M40 215h36 M284 425h36" opacity=".55"/>
+<circle cx="180" cy="320" r="94" stroke-width="2" stroke-dasharray="3 12"/>
+  </g>
+</svg>

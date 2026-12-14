@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Lignes de vitesse racing" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="4" d="M28 210h155M12 250h210M40 290h170M160 350h180M110 390h230M35 430h170" opacity=".8"/>
+<path stroke-width="2" d="M235 190h90M255 470h75" opacity=".45"/><path stroke-width="3" d="m265 310 38 20-38 20"/>
+  </g>
+</svg>

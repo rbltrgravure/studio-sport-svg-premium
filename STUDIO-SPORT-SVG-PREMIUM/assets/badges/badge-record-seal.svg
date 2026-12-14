@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Sceau record" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="180" cy="320" r="120" stroke-width="3"/><circle cx="180" cy="320" r="98" stroke-width="1.5" stroke-dasharray="4 7"/>
+<path stroke-width="3" d="M180 175v-24m0 338v-24M35 320H11m338 0h-24"/>
+<path stroke-width="2" d="m145 322 24 24 49-58"/>
+  </g>
+</svg>

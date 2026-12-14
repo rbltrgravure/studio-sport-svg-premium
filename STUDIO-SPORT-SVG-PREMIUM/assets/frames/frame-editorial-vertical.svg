@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Cadre vertical éditorial" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="24" y="70" width="312" height="500" rx="8" stroke-width="2"/>
+<path stroke-width="4" d="M24 145h48M288 145h48M24 495h48M288 495h48"/>
+<path stroke-width="1.5" opacity=".35" d="M40 95h280M40 545h280"/>
+  </g>
+</svg>

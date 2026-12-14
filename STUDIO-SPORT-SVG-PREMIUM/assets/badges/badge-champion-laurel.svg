@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Lauriers champion" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3" d="M135 430C75 370 65 275 110 205 M225 430c60-60 70-155 25-225"/>
+<g stroke-width="2"><path d="m110 205-35-20 8 40z M92 260l-42-10 18 38z M95 320l-42 5 28 30z M112 375l-35 22 40 10z M250 205l35-20-8 40z M268 260l42-10-18 38z M265 320l42 5-28 30z M248 375l35 22-40 10z"/></g>
+<circle cx="180" cy="320" r="70" stroke-width="2" stroke-dasharray="4 8"/>
+  </g>
+</svg>

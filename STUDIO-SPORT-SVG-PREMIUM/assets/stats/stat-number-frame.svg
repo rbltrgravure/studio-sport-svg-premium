@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Cadre chiffre clé" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3" d="M45 245V190h55 M260 190h55v55 M45 395v55h55 M260 450h55v-55"/>
+<path stroke-width="1.5" opacity=".35" d="M75 320h210"/><circle cx="180" cy="320" r="92" stroke-width="2" stroke-dasharray="3 9"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Coins éditoriaux" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="4" d="M32 100h54M32 100v54 M328 100h-54M328 100v54 M32 540h54M32 540v-54 M328 540h-54M328 540v-54"/>
+<path stroke-width="1.5" opacity=".35" d="M32 180h296M32 460h296"/>
+  </g>
+</svg>

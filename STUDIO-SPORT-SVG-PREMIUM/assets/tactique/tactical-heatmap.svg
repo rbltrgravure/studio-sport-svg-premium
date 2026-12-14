@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Carte tactique zones chaudes" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="2" opacity=".55" d="M42 155h276v330H42z M180 155v330 M42 320h276"/>
+<ellipse cx="110" cy="260" rx="48" ry="62" stroke-width="2" opacity=".8"/>
+<ellipse cx="245" cy="390" rx="55" ry="70" stroke-width="2" opacity=".8"/>
+<circle cx="110" cy="260" r="13" fill="#C6FF00" stroke="none"/><circle cx="245" cy="390" r="13" fill="#C6FF00" stroke="none"/>
+  </g>
+</svg>

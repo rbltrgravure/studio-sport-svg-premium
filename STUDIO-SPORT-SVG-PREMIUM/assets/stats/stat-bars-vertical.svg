@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Barres statistiques" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="2" opacity=".35" d="M45 470h270 M45 170v300"/>
+<rect x="70" y="350" width="38" height="120" rx="4" stroke-width="2"/><rect x="132" y="270" width="38" height="200" rx="4" stroke-width="2"/><rect x="194" y="210" width="38" height="260" rx="4" stroke-width="2"/><rect x="256" y="145" width="38" height="325" rx="4" stroke-width="2"/>
+  </g>
+</svg>

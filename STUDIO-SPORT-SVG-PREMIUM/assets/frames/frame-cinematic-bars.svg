@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Cadres cinématiques" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="2" d="M0 130h360M0 510h360"/>
+<path stroke-width="1.5" opacity=".35" d="M28 150h304M28 490h304"/>
+<path stroke-width="3" d="M28 130v22M332 130v22M28 488v22M332 488v22"/>
+  </g>
+</svg>

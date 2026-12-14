@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Formation 4-2-3-1" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="1.5" opacity=".5" d="M40 145h280v350H40z M40 320h280 M180 145v350"/>
+<g stroke-width="2"><circle cx="180" cy="455" r="9"/><circle cx="95" cy="380" r="8"/><circle cx="265" cy="380" r="8"/><circle cx="140" cy="330" r="8"/><circle cx="220" cy="330" r="8"/><circle cx="85" cy="245" r="8"/><circle cx="180" cy="245" r="8"/><circle cx="275" cy="245" r="8"/><circle cx="125" cy="185" r="8"/><circle cx="235" cy="185" r="8"/><circle cx="180" cy="165" r="8"/></g>
+  </g>
+</svg>

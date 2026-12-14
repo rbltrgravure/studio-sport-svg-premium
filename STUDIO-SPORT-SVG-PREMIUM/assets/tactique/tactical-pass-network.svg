@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Réseau de passes" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke="#C6FF00" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="2"><path d="M75 410 145 300 245 350 290 210 145 300 95 190 290 210 245 350 75 410" opacity=".75"/>
+<circle cx="75" cy="410" r="10" fill="#C6FF00" stroke="none"/><circle cx="145" cy="300" r="9"/><circle cx="245" cy="350" r="9"/><circle cx="290" cy="210" r="10" fill="#C6FF00" stroke="none"/><circle cx="95" cy="190" r="8"/></g>
+  </g>
+</svg>
